@@ -1,16 +1,92 @@
-# water_alert_app
+# 💧 Water Alert
 
-A new Flutter project.
+### ระบบแจ้งปัญหาน้ำประปาในชุมชน
 
-## Getting Started
+## 📌 รายละเอียดโครงการ
 
-This project is a starting point for a Flutter application.
+Water Alert เป็นแอปพลิเคชันสำหรับแจ้งปัญหาเกี่ยวกับระบบน้ำประปาในชุมชน เช่น น้ำไม่ไหล น้ำรั่ว หรือคุณภาพน้ำไม่สะอาด
+ผู้ใช้งานสามารถแจ้งปัญหาพร้อมรายละเอียดสถานที่ เพื่อให้หน่วยงานหรือผู้ดูแลระบบสามารถตรวจสอบและแก้ไขปัญหาได้อย่างรวดเร็ว
 
-A few resources to get you started if this is your first Flutter project:
+แอปพลิเคชันนี้พัฒนาด้วย Flutter และใช้ SQLite เป็นฐานข้อมูลภายในเครื่อง รวมถึงใช้ Provider ในการจัดการ State ของแอปพลิเคชัน
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎯 จุดประสงค์ของแอป
+
+1. เพื่อให้ประชาชนสามารถแจ้งปัญหาระบบน้ำประปาในชุมชนได้สะดวก
+2. เพื่อช่วยให้หน่วยงานที่เกี่ยวข้องสามารถติดตามและแก้ไขปัญหาได้รวดเร็ว
+3. เพื่อจัดเก็บข้อมูลการแจ้งปัญหาไว้เป็นประวัติสำหรับตรวจสอบภายหลัง
+
+---
+
+## 👥 กลุ่มผู้ใช้งาน
+
+* ประชาชนในชุมชน
+* เจ้าหน้าที่ดูแลระบบน้ำประปา
+* ผู้ดูแลระบบ
+
+---
+
+## ⚙️ เทคโนโลยีที่ใช้
+
+* **Flutter** : ใช้พัฒนาแอปพลิเคชัน
+* **Provider** : ใช้จัดการ State ของแอป
+* **SQLite (sqflite)** : ใช้จัดเก็บข้อมูลภายในเครื่อง
+* **Dart** : ภาษาโปรแกรมหลักในการพัฒนา
+
+---
+
+## ✨ ความสามารถของแอป (Features)
+
+* เพิ่มการแจ้งปัญหาน้ำประปา
+* แสดงรายการปัญหาที่แจ้ง
+* ระบุรายละเอียดและสถานที่เกิดปัญหา
+* แสดงสถานะของปัญหา
+* บันทึกข้อมูลในฐานข้อมูล SQLite
+
+---
+
+## 🖥️ หน้าจอของแอป
+
+### หน้าแสดงรายการปัญหา
+
+แสดงรายการปัญหาน้ำประปาที่ถูกแจ้งในระบบ
+
+### หน้าเพิ่มการแจ้งปัญหา
+
+ผู้ใช้งานสามารถกรอกข้อมูลปัญหา เช่น
+
+* หัวข้อปัญหา
+* รายละเอียด
+* สถานที่
+
+---
+
+## 📂 โครงสร้างโปรเจค
+
+lib
+├── database
+│   └── database_helper.dart
+├── models
+│   └── report_model.dart
+├── providers
+│   └── report_provider.dart
+├── screens
+│   ├── home_screen.dart
+│   └── add_report_screen.dart
+└── main.dart
+
+---
+
+## ▶️ รูปแอพลิเคชั่น
+---
+<img width="755" height="925" alt="image" src="https://github.com/user-attachments/assets/48275fe3-7123-404b-bbf6-f12e1b0015f7" />
+
+<img width="755" height="925" alt="Screenshot 2569-03-13 at 15 18 03" src="https://github.com/user-attachments/assets/a63d5f0b-3fbc-4075-bada-171590561f19" />
+
+---
+
+## 👨‍💻 ผู้พัฒนา
+
+Kittaphon Laemthai
+สำหรับการเรียนรายวิชา Mobile Application Development
